@@ -2,7 +2,7 @@
 
 A small Windows app that types your pasted text into any text box, keeping spaces, tabs and line breaks. Written in C with the Win32 API.
 
-![Screenshot](screenshot.png)
+![Screenshot](Screenshot.png)
 
 ## Features
 - Global **Ctrl+O** hotkey to type, **Esc** to stop
